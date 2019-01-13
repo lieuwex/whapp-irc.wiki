@@ -10,7 +10,7 @@ docker run -d \
 	-e "HOST=IP_ADDRESS_OR_DOMAIN_HERE" \
 	lieuwex/whapp-irc
 ```
-3. setup a new server to whapp-irc in your irc client, if your client is up-to-date with the IRCv3 kids you can add the `server-time` and `whapp-irc/replay` capabilities.
+3. setup a new server for whapp-irc in your irc client, if your client is up-to-date with the IRCv3 kids you can add the `server-time` and `whapp-irc/replay` capabilities.
 4. connect to the created server in step 3.
 5. a chat to `status` should be opened, providing you with a URL to a QR code you should scan using WhatsApp on your phone, afterwards a message 'logged in' should appear. whapp-irc is now fetching your chats, wait until you get a 'ready for new messages' and you should be good.
 6. enjoy!
