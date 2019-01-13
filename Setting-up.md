@@ -1,5 +1,5 @@
 0. get a device capable of running beeps and bloops, after this called "server".
-1. [install docker](https://docs.docker.com/install/)
+1. [install docker](https://docs.docker.com/install/) on your server.
 2. On your server, fill in `PATH_TO_DIR_FOR_DATA_HERE` to a local dir where whapp-irc can store stuff and `IP_ADDRESS_OR_DOMAIN_HERE` to the hostname accessible from other computers (in particular the ones where you want to connect from), and run:
 ```
 docker run -d \
